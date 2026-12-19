@@ -34,7 +34,7 @@
 ## 🖼️ FerrumLab Logo
 
 <div align="center">
-  <img src="[src/ferrumlab_logo_preview.png](https://raw.githubusercontent.com/learn6069-gif/Ferrumlab/refs/heads/main/ferrumlab_logo_preview.png)" alt="FerrumLab Logo" width="256" height="256">
+  <img src="[https://raw.githubusercontent.com/learn6069-gif/Ferrumlab/refs/heads/main/ferrumlab_logo_preview.png](https://raw.githubusercontent.com/learn6069-gif/Ferrumlab/refs/heads/main/ferrumlab_logo_preview.png)" alt="FerrumLab Logo" width="256" height="256">
   <p><em>FerrumLab Logo — Iron (Fe) atom with crystal lattice</em></p>
 </div>
 
