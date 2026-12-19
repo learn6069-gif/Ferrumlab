@@ -296,7 +296,7 @@ MIT License — see [LICENSE](LICENSE.txt)
 ---
 
 <div align="center">
-  <img src="src/ferrumlab_logo_preview.png" alt="FerrumLab" width="128">
+  <img src="https://raw.githubusercontent.com/learn6069-gif/Ferrumlab/refs/heads/main/ferrumlab_logo_preview.png" alt="FerrumLab" width="128">
   <p><strong>FerrumLab</strong> — Where metallurgy meets AI</p>
   <p><em>Built with ❤️ in Rust</em></p>
 </div>
